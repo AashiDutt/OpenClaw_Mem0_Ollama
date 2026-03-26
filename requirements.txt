@@ -1,0 +1,4 @@
+# Local AI Coding Assistant — Python dependencies
+mem0ai>=0.1.0
+qdrant-client>=1.9.0
+ollama>=0.2.0
